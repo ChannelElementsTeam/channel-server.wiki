@@ -28,11 +28,11 @@ The messages are exchanged using secure websockets.  The messages are encoded in
 
 The following is organized from bottom to top in the belief that it is easiest to build up your understanding starting with the very basics.  Alternatively, review these in any order that works best for you.
 
-**[Channel Messages](https://github.com/SevogleAdmin/braid-comm-server/wiki/Braid-Message)**:  what every message on a Braid socket looks like
+**[Channel Messages](./Channel-Messages)**:  what every message on a Braid socket looks like
 
-**[Channel Control Messages](https://github.com/SevogleAdmin/braid-comm-server/wiki/Braid-Control-Messages)**:  how clients ask to join and leave channels and hear about changes
+**[Channel Control Messages](./Control-Channel-Messages)**:  how clients ask to join and leave channels and hear about changes
 
-**[Channel Sockets](https://github.com/SevogleAdmin/braid-comm-server/wiki/Braid-Sockets)**:  how these sockets get created and connected
+**[Channel Sockets](./Channel-Sockets)**:  how these sockets get created and connected
 
 **[Joining a channel](https://github.com/SevogleAdmin/braid-comm-server/wiki/Control-Message:-JOIN-and-JOIN-REPLY)**: the control messages exchanged over the Braid socket to join a channel
 
