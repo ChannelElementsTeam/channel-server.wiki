@@ -34,27 +34,27 @@ The following is organized from bottom to top in the belief that it is easiest t
 
 **[Channel Sockets](./Channel-Sockets)**:  how these sockets get created and connected
 
-**[Joining a channel](https://github.com/SevogleAdmin/braid-comm-server/wiki/Control-Message:-JOIN-and-JOIN-REPLY)**: the control messages exchanged over the Braid socket to join a channel
+**[Joining a channel](./Joining-a-channel)**: the control messages exchanged over the Braid socket to join a channel
 
-**[Leaving a channel](https://github.com/SevogleAdmin/braid-comm-server/wiki/Control-Message:-LEAVE-and-LEAVE-REPLY)**: the control messages exchanged to leave a channel (permanently or temporarily)
+**[Leaving a channel](./Leaving-a-channel)**: the control messages exchanged to leave a channel (permanently or temporarily)
 
-**[Using Channel History](https://github.com/SevogleAdmin/braid-comm-server/wiki/Channel-History)**:  how to catch up with channel content that happened before you joined
+**[Using Channel History](./Channel-History)**:  how to catch up with channel content that happened before you joined
 
-**[Fetching information on a channel](https://github.com/SevogleAdmin/braid-comm-server/wiki/Fetching-Information-on-a-Channel)**: information about a channel before connecting to it
+**[Fetching information on a channel](./Fetching-Information-on-a-Channel)**: information about a channel before connecting to it
 
-**[Fetching a list of channels](https://github.com/SevogleAdmin/braid-comm-server/wiki/Fetching-a-list-of-channels)**: fetch recent channels from a provider that you've been active on
+**[Fetching a list of channels](./Fetching-a-list-of-channels)**: fetch recent channels from a provider that you've been active on
 
-**[Using a share code](https://github.com/SevogleAdmin/braid-comm-server/wiki/Using-a-Braid-Share-Code)**: what to do with a Braid share code someone gives you
+**[Using a share code](./Using-a-share-code)**: what to do with a Braid share code someone gives you
 
-**[Sharing a channel](https://github.com/SevogleAdmin/braid-comm-server/wiki/Sharing-a-channel)**:  how to share a Braid channel so that someone else can join
+**[Sharing a channel](./Sharing-a-channel)**:  how to share a Braid channel so that someone else can join
 
-**[Registration](https://github.com/SevogleAdmin/braid-comm-server/wiki/Registration)**:  how a client gets started with a new Braid service provider
+**[Registration](./Registration)**:  how a client gets started with a new Braid service provider
 
-**[Creating a new channel](https://github.com/SevogleAdmin/braid-comm-server/wiki/Creating-a-new-Braid-channel)**:  how to create a new channel
+**[Creating a new channel](./Creating-a-new-channel)**:  how to create a new channel
 
-**[In-band notifications](https://github.com/SevogleAdmin/braid-comm-server/wiki/Control-Message-Notifications)**:  notification control messages sent by the server to clients
+**[Notification messages](./Control-Message-Notifications)**:  notification control messages sent by the server to clients
 
-**[Architecture](https://github.com/SevogleAdmin/braid-comm-server/wiki/Braid-Architecture)**: putting it all together in one big picture
+**[Architecture](./Architecture)**: putting it all together in one big picture
 
 
 
