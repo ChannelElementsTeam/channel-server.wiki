@@ -6,16 +6,16 @@ End-to-end communication in a ChannelElements network takes place over "channels
 
 Channels are multiplexed together on a "channel socket" between a client and the transport switch that is hosting that channel.  If all participants drop off of a channel, then the channel continues to exist, but when clients wish to rejoin that channel, they may find that it has been moved to a new transport switch.   In this way, the same channels can potentially last for years.  Or a channel may be created, joined by two or more participants, and then closed within seconds.  Channels can carry just about any content imaginable -- from simple text messages to real-time streaming media content.
 
-Here's how a client creates its first channel.  A client:
+Here's how a client creates its first channel.  At the user's request, the client:
 
 1. [registers](./Registration) with a braid service provider (although this may not require any user involvement), 
 2. [requests a new channel](https://github.com/SevogleAdmin/braid-comm-server/wiki/Creating-a-new-Braid-channel), 
 3. [opens a socket](https://github.com/SevogleAdmin/braid-comm-server/wiki/Braid-Sockets) to the assigned transport switch, 
 4. [joins the new channel](https://github.com/SevogleAdmin/braid-comm-server/wiki/Control-Message:-JOIN-and-JOIN-REPLY) by sending a **join** control message over the socket, 
-5. [fetches a sharing code](https://github.com/SevogleAdmin/braid-comm-server/wiki/Sharing-a-channel), and 
-6. sends that share code to one or more other people (through any means of communicating a URL).  
+5. when requested by the user, [fetches a sharing code](https://github.com/SevogleAdmin/braid-comm-server/wiki/Sharing-a-channel), and 
+6. makes that share code available to one or more other people (through any means of communicating a URL, including a different channel).  
 
-One of these person with the share code uses their client to:
+One of these people with the share code gives it to their client which:
 
 1. [fetches information about the share code]() using the share code as a URL,
 2. [registers](./Registration) if the user hasn't previously registered with this service provider,
