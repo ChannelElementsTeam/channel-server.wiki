@@ -1,6 +1,6 @@
 ChannelElements clients and servers communicate primarily over websockets that conform to [RFC 6455](https://tools.ietf.org/html/rfc6455).
 
-The messages exchanged on these sockets must all conform to the [Channel Message specification](./Channel-Message).
+The messages exchanged on these sockets must all conform to the [Channel Message specification](./Channel-Messages).
 
 Some of these messages are used for control purposes, and these conform to the [Control Channel Message specification](./Control-Channel-Messages).
 
@@ -14,7 +14,7 @@ When opening the new websocket, the client will be required to provide credentia
 
 With the websocket open, the server will begin to send periodic **ping** control messages to which the client must respond with **ping-reply** messages.  Otherwise, nothing will be on the socket until the client sends a **join** message containing the channelId of the channel to be joined and the **identity** information to be shared with other participants in **join-notify** messages.  The server will respond with a **join-reply** message containing information about the current participants and the **senderCode** to be used by the client when sending messages to that channel.
 
-Note that the client is required to populate the **timestamp** field in all messages sent correctly.  This is described in details in the [Channel Message specification](./Channel-Message).
+Note that the client is required to populate the **timestamp** field in all messages sent correctly.  This is described in details in the [Channel Message specification](./Channel-Messages).
 
 The client is free to close the websocket at any time.  The server will notify other participants of all channels that the client had joined, just as if the client had sent a **leave** request for each.  The client can later open a new websocket and will then have to send **join** messages again for any channels that are to be re-joined.  
 
