@@ -40,7 +40,7 @@ The following is organized from bottom to top in the belief that it is easiest t
 
 **[Using Channel History](./Channel-History)**:  how to catch up with channel content that happened before you joined
 
-**[Fetching information on a channel](./Fetching-Information-on-a-Channel)**: information about a channel before connecting to it
+**[Fetching information on a channel](./Fetching-Information-on-a-channel)**: information about a channel before connecting to it
 
 **[Fetching a list of channels](./Fetching-a-list-of-channels)**: fetch recent channels from a provider that you've been active on
 
