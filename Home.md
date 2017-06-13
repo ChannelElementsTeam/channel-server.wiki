@@ -22,19 +22,19 @@ You can read all about the details below.  But here are the basics:
 
 The core concept is a "channel".  This is a way for two or more people (or other entities) to communicate.  A service provider hosts a channel and after clients join the channel, the service provider will deliver messages from them to other active participants in the channel.  If a participant joins (or rejoins) a channel later, they can ask the service provider for history -- allowing them to catch up on what has happened on the channel.  The service provider doesn't care about what is carried on the channel.  They are opaque binary messages as far as the service provider is concerned -- and could be encrypted end-to-end if the clients prefer.  The service provider hosts a "manifest" for each channel that allows all participants to agree on how to use that channel.  One channel might carry chat messages while another is exchanging real-time video and another channel might be used for an online game.  Even a single channel might carry a mixture of message types.  The service provider doesn't know and doesn't care.  A channel might last 2 minutes or 2 years.  It doesn't matter.
 
-The messages are exchanged using secure websockets.  The messages are encoded in a way that ensures that Braid can be used for almost any form of digital communication.  We've considered clock synchronization, delivery sequencing, reliable transport, etc.   And we've kept it simple.  It's all based on common internet standards:  HTTPS, REST, websockets, and JSON.
+The messages are exchanged using secure websockets.  The messages are encoded in a way that ensures that ChannelElements can be used for almost any form of digital communication.  We've considered clock synchronization, delivery sequencing, reliable transport, etc.   And we've kept it simple.  It's all based on common internet standards:  HTTPS, REST, websockets, and JSON.
 
 ## Specifications 
 
 The following is organized from bottom to top in the belief that it is easiest to build up your understanding starting with the very basics.  Alternatively, review these in any order that works best for you.
 
-**[Channel Messages](./Channel-Messages)**:  what every message on a Braid socket looks like
+**[Channel Messages](./Channel-Messages)**:  what every message on a socket looks like
 
 **[Channel Control Messages](./Control-Channel-Messages)**:  how clients ask to join and leave channels and hear about changes
 
 **[Channel Sockets](./Channel-Sockets)**:  how these sockets get created and connected
 
-**[Joining a channel](./Joining-a-channel)**: the control messages exchanged over the Braid socket to join a channel
+**[Joining a channel](./Joining-a-channel)**: the control messages exchanged over the socket to join a channel
 
 **[Leaving a channel](./Leaving-a-channel)**: the control messages exchanged to leave a channel (permanently or temporarily)
 
@@ -44,11 +44,11 @@ The following is organized from bottom to top in the belief that it is easiest t
 
 **[Fetching a list of channels](./Fetching-a-list-of-channels)**: fetch recent channels from a provider that you've been active on
 
-**[Using a share code](./Using-a-share-code)**: what to do with a Braid share code someone gives you
+**[Using a share code](./Using-a-share-code)**: what to do with a share code someone gives you
 
-**[Sharing a channel](./Sharing-a-channel)**:  how to share a Braid channel so that someone else can join
+**[Sharing a channel](./Sharing-a-channel)**:  how to share a channel so that someone else can join
 
-**[Registration](./Registration)**:  how a client gets started with a new Braid service provider
+**[Registration](./Registration)**:  how a client gets started with a new service provider
 
 **[Creating a new channel](./Creating-a-new-channel)**:  how to create a new channel
 
