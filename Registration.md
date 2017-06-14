@@ -15,7 +15,8 @@ When a client determines that it will need to use a service provider that it has
         "registrationUrl": "https://example.org/d/register",
         "accountUrl": "https://example.org/d/account",
         "createChannelUrl": "https://example.org/d/channels/create",
-        "channelListUrl": "https://example.org/d/channels"
+        "channelListUrl": "https://example.org/d/channels",
+        "sharingUrl": "https://example.org/d/share"
       }
     }
 
@@ -38,7 +39,8 @@ The **registrationUrl** explains where to programmatically establish a new accou
         "registrationUrl": "https://example.org/d/register",
         "accountUrl": "https://example.org/d/account",
         "createChannelUrl": "https://example.org/d/channels/create",
-        "channelListUrl": "https://example.org/d/channels"
+        "channelListUrl": "https://example.org/d/channels",
+        "sharingUrl": "https://example.org/d/share"
       },
       identity: {...}
     }
@@ -59,7 +61,8 @@ In this example, the client has POSTed a request to the registration URL and has
         "registrationUrl": "https://example.org/d/register",
         "accountUrl": "https://example.org/d/account",
         "createChannelUrl": "https://example.org/d/channels/create",
-        "channelListUrl": "https://example.org/d/channels"
+        "channelListUrl": "https://example.org/d/channels",
+        "sharingUrl": "https://example.org/d/share"
       },
       "identity": {...}
     }
