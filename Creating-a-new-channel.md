@@ -12,11 +12,11 @@ Once registration is completed, your client will use the createChannelUrl from t
         "maxHistoryCount": 1000, // messages
         "maxHistorySeconds":  7776000 // 3 months
         "priority": false, // real-time media
+        "topology": "many-to-many", // or "many-to-one" or "one-to-many"
         "maxParticipants": 256,
         "maxPayloadSize": 65535, // bytes
         "maxMessageRate": 32, // messages per second
         "maxDataRate": 65535, // bytes per second
-        "mode": "many-to-many" // or "one-to-many", "many-to-one"
       },
       "details": {...}
     }
@@ -36,6 +36,8 @@ The **options** includes information describing what you are expecting from the 
 The **history** option indicates whether you'd like the service provider to store messages exchanged on the channel.  This is valuable because it means that users who join a channel later can get the history of what has happened on a channel.  This also enables services like email where no two channel users may be online at the same time.  The **maxHistoryCount** tells the server the maximum number of messages to keep, discarding older messages when this limit is reached.  The **maxHistorySeconds** tells the server about how long to keep history messages.  Depending on the type of conversation that the channel will be used for, one or both of these limits may be useful. 
 
 The **priority** option indicates whether clients are allowed to tag messages in this channel with a priority bit.  (See the **behavior** field in the [Channel Message specification](./Channel-Message).)  If false, the server will ignore the priority bit in messages it forwards.
+
+The **topology** option determines if and how messages will be delivered by the server.  The default **many-to-many** means that any message sent by any active participant on the channel will be delivered to all other active participants.  **many-to-one** means that a message sent by any participant (other than the creator) will be delivered to the creator, and messages sent by the creator will be delivered to all active participants.  **one-to-many** means that only messages from the creator will be delivered and will be forwarded to all active participants.  Messages from other participants are not delivered.
 
 The remaining option fields control other restrictions on the channel.  Some providers may choose to limit channels in various ways.  By being explicit about the maximums needed on any one channel, this may help clarify to the service provider where to impose those restrictions.
 
