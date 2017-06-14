@@ -20,8 +20,9 @@ The **requestId** is optional and is used for control messages that are requests
 
 The **type** field is mandatory for all messages and tells the recipient the purpose of the message.  The supported types are as follows.  Tap on a message type to see additional details.
 * [**join** and **join-reply**](./Joining-a-channel):  Client's request to join a channel, and server's reply
-* [**leave** and **leave-reply**](https://github.com/ChannelElementsTeam/channel-server/wiki/Leaving-a-channel): Client's request to leave a channel and server's reply
-* [**join-notify** and **leave-notify**](https://github.com/ChannelElementsTeam/channel-server/wiki/Control-Message-Notifications):  Notifications sent by the server about presence events
+* [**leave** and **leave-reply**](./Leaving-a-channel): Client's request to leave a channel and server's reply
+* [**join-notify**, **leave-notify**](./Control-Message-Notifications):  Notifications sent by the server about presence events
+* [**channel-deleted**](./Deleting-a-channel): Notification sent when an active channel has been deleted
 * [**history-request**, **history-reply** and **history-message**](./Channel-History):  Client's request for historical channel messages and server's reply, plus message delivery
 * [**ping** and **ping-reply**](./Ping): Socket keepalive and verification
 * [**rate-limit**](./Rate-limiting):  Sent by the server to tell a client that messages on a channel may be lost because rate limits have been reached
