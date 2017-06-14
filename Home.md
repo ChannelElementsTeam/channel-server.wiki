@@ -62,6 +62,8 @@ The messages are exchanged using secure websockets.  The messages are encoded in
 
 **[Notifications](./Control-Message-Notifications)**
 
+**[Keep-alive: Ping](./Ping)**
+
 
 
 
