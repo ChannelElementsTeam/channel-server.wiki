@@ -17,7 +17,8 @@ Having determined the appropriate URL, the client fetches the service provider i
         "registrationUrl": "https://example.org/d/register",
         "accountUrl": "https://example.org/d/account",
         "createChannelUrl": "https://example.org/d/channels/create",
-        "channelListUrl": "https://example.org/d/channels"
+        "channelListUrl": "https://example.org/d/channels",
+        "sharingUrl": "https://example.org/d/share"
       },
       "provider": {
         "name": "Bob's Services",
