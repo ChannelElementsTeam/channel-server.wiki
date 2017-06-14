@@ -64,6 +64,8 @@ The messages are exchanged using secure websockets.  The messages are encoded in
 
 **[Keep-alive: Ping](./Ping)**
 
+**[Error notifications](./Error-notifications)**
+
 
 
 
