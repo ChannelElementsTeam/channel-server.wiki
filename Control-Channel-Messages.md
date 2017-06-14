@@ -6,7 +6,7 @@ All messages, including control messages, must conform to the [Channel Message s
 
     JSON Length:     4 bytes:  The length of the JSON Message portion of the payload to follow (not including this length field) and is big-endian
     JSON Message:   variable:  The control message encoded as a UTF-8 string encoded as a JSON object
-    Binary portion: variable:  The remainder of the payload (if any) contains additional binary information (e.g., [history-message](./Channel-History))
+    Binary portion: variable:  The remainder of the payload (if any) contains additional binary information (e.g., history-message)
 
 Control messages are those whose channel and sender codes are both zero.  All control messages include a JSON-encoded portion that has the following structure (shown here using Typescript syntax):
 
