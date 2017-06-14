@@ -44,6 +44,8 @@ The messages are exchanged using secure websockets.  The messages are encoded in
 
 **[Using a share code](./Using-a-share-code)**
 
+**[Deleting a channel](./Deleting-a-channel)**
+
 ### Channel Sockets
 
 **[Channel Sockets](./Channel-Sockets)**
@@ -60,7 +62,9 @@ The messages are exchanged using secure websockets.  The messages are encoded in
 
 **[Using channel history](./Channel-History)**
 
-**[Notifications](./Control-Message-Notifications)**
+**[Presence notifications](./Control-Message-Notifications)**
+
+**[Channel deleted notifications](./Deleting-a-channel)**
 
 **[Keep-alive: Ping](./Ping)**
 
