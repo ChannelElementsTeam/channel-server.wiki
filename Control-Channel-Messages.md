@@ -23,6 +23,6 @@ The **type** field is mandatory for all messages and tells the recipient the pur
 * [**leave** and **leave-reply**](https://github.com/ChannelElementsTeam/channel-server/wiki/Leaving-a-channel): Client's request to leave a channel and server's reply
 * [**join-notify** and **leave-notify**](https://github.com/ChannelElementsTeam/channel-server/wiki/Control-Message-Notifications):  Notifications sent by the server about presence events
 * [**history-request**, **history-reply** and **history-message**](./Channel-History):  Client's request for historical channel messages and server's reply, plus message delivery
-* **ping** and **ping-reply**: Socket keepalive and verification
+* [**ping** and **ping-reply**](./Ping): Socket keepalive and verification
 * **rate-limit**:  Sent by the server to tell a client that messages on a channel may be lost because rate limits have been reached
 * **error**:  Sent by a server to indicate a general error condition to a client, such as when the server detects that the client has done something illegal like sending a packet on a channel that doesn't exist
