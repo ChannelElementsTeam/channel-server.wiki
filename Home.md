@@ -50,6 +50,8 @@ The following is organized from bottom to top in the belief that it is easiest t
 
 **[Registration](./Registration)**:  how a client gets started with a new service provider
 
+**[Finding-a-server](./Finding-a-server)**: how to find information about a server before registering
+
 **[Creating a new channel](./Creating-a-new-channel)**:  how to create a new channel
 
 **[Notification messages](./Control-Message-Notifications)**:  notification control messages sent by the server to clients
