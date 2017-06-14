@@ -26,11 +26,13 @@ The messages are exchanged using secure websockets.  The messages are encoded in
 
 ## Specifications 
 
-The following is organized from bottom to top in the belief that it is easiest to build up your understanding starting with the very basics.  Alternatively, review these in any order that works best for you.
+**[Architecture](./Architecture)**: the big picture of how it fits together
 
-**[Channel Messages](./Channel-Messages)**:  what every message on a socket looks like
+**[Creating a new channel](./Creating-a-new-channel)**:  how to create a new channel
 
-**[Channel Control Messages](./Control-Channel-Messages)**:  how clients ask to join and leave channels and hear about changes
+**[Channel Messages](./Channel-Messages)**:  the lowest level:  what a message looks like on a channel
+
+**[Channel Control Messages](./Control-Channel-Messages)**:  the control messages between a client and a server
 
 **[Channel Sockets](./Channel-Sockets)**:  how these sockets get created and connected
 
@@ -52,11 +54,8 @@ The following is organized from bottom to top in the belief that it is easiest t
 
 **[Finding-a-server](./Finding-a-server)**: how to find information about a server before registering
 
-**[Creating a new channel](./Creating-a-new-channel)**:  how to create a new channel
-
 **[Notification messages](./Control-Message-Notifications)**:  notification control messages sent by the server to clients
 
-**[Architecture](./Architecture)**: putting it all together in one big picture
 
 
 
