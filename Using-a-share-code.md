@@ -13,7 +13,9 @@ A ChannelElements share code is a URL.  Your client will fetch the information a
       "details": {...}
     }
 
-Notice that no credentials have been provided when you fetch this share code.  That's because you don't really know which provider is handling it.  Notice that the status code return is 202, rather than 200.  This means that you have successfully fetched the basic sharing information, but you are not complete.
+Notice that no credentials have been provided when you fetch this share code.  That's because you don't really know which provider is handling it.  Note that the client should make no assumptions about which provider is associated with a share code based on the URL's domain or prefix.  Each time a client processes a new share code, it must go through this two-step process.
+
+Notice that the status code return is 202, rather than 200.  This means that you have successfully fetched the basic sharing information, but you are not complete.
 
 The information returned includes the **registrationUrl** and **providerUrl** which tells you about the provider.  The **details** provides the metadata provided by the client that created this share code, if any.
 
