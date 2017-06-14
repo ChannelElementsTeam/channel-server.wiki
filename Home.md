@@ -26,7 +26,7 @@ The messages are exchanged using secure websockets.  The messages are encoded in
 
 ## Details 
 
-**[Architecture](./Architecture)**: the big picture of how it fits together
+**[Architecture](./Architecture)**: the big picture:  read this first
 
 ### REST Services
 
