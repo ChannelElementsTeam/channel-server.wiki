@@ -6,26 +6,55 @@ A ChannelElements share code is a URL.  Your client will fetch the information a
 
     GET https://example.org/d/invitation/3YfUU2f
 
-    200 OK
+    202 OK
     {
+      "providerUrl": "https://example.org/channel-elements.json",
       "registrationUrl": "https://example.org/d/register",
-      "channelId": "78de0cce-9305-487e-948e-0808e2c71c1c",
-      "channelUrl": "/d/channels/78de0cce-9305-487e-948e-0808e2c71c1c",
       "details": {...}
     }
 
-The **registrationUrl** field identifies the service provider hosting the channel.  Your client will check to see if it already has registered an account at that URL.  If so, it will have credentials stored for that provider.  If not, it will use this URL to [register for a new account](./Registration).
+Notice that no credentials have been provided when you fetch this share code.  That's because you don't really know which provider is handling it.  Notice that the status code return is 202, rather than 200.  This means that you have successfully fetched the basic sharing information, but you are not complete.
 
-The **channelId** field is the permanent identifier for the channel.  This will help your client recognize whether it is already a member of this channel.
+The information returned includes the **registrationUrl** and **providerUrl** which tells you about the provider.  The **details** provides the metadata provided by the client that created this share code, if any.
 
-The **channelUrl** field tells your client where to go for more information about the channel, but can only be accessed with credentials returned from registration.
+The next step is for the client to determine whether it already has credentials for this providers.  If not, then it will use the **registrationUrl** to register and get a new set of credentials.  Using these credentials, the client repeats the request, but this time using those credentials:
 
-The **details** field contains additional information provided when the channel was shared.  This is opaque to the service provider.
+    GET https://example.org/d/invitation/3YfUU2f
+    Authorization: Basic QWxhZGRpbjpPcGVuU2VzYW1l
 
-Using credentials provided through registration (now or previously), your client now accesses the channel information:
+    200 OK
+    {
+      "channelId": "78de0cce-9305-487e-948e-0808e2c71c1c",
+      "channelUrl": "https://example.org/d/channels/78de0cce-9305-487e-948e-0808e2c71c1c",
+      "registerUrl": "https://example.org/d/register",
+      "transportUrl": "wss://example.org/b/s1",
+      "options": {
+        "history": true,
+        "maxHistoryCount": 1000, // messages
+        "maxHistorySeconds":  7776000 // 3 months
+        "priority": false, // real-time media
+        "maxParticipants": 256,
+        "maxPayloadSize": 65535, // bytes
+        "maxMessageRate": 32, // messages per second
+        "maxDataRate": 65535, // bytes per second
+      },
+      "details": {...},
+      "isCreator": false,
+      "memberCount": 34,
+      "recentlyActiveMembers": [{
+        "participantId": "p-fbad0097-e29b-4030-a3b2-280b7ec3cca0",
+        "details": {...},
+        "isCreator": true,
+        "memberSince": 1497211016,
+        "lastActive": 1497211016
+      }, ...
+      ],
+      "created": 1497479139000,
+      "lastUpdated": 1497479139000
+    }
 
-Your client will then [fetch the channel details](./Fetching-information-on-a-channel) using the **channelUrl**.
-    
-Having fetched the channel details, your client will open a websocket to the **transportUrl** if it didn't already have one open.  Note that credentials are required (based on registration) to connect to the websocket.  This uses Basic Authentication -- meaning that the credentials must be used to create an Authorization header -- just like using other REST services.
+On this second pass, using credentials, the server provides the information about the channel that has been shared.  This is exactly the same information that the client would receive by [fetching the channel information](./Fetching-information-on-a-channel).
+
+With these channel details, your client will open a websocket to the **transportUrl** (if it didn't already have one open).  Note that credentials are required (based on registration) to connect to the websocket.  This uses Basic Authentication -- meaning that the credentials must be used to create an Authorization header -- just like using other REST services.
 
 With the websocket open, your client is now able to take the last step to join the channel by sending a [**join**](./Joining-a-channel) message.  If appropriate, your client may also fetch some or all of the history for the channel.
