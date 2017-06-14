@@ -66,6 +66,8 @@ The messages are exchanged using secure websockets.  The messages are encoded in
 
 **[Error notifications](./Error-notifications)**
 
+**[Rate limiting](./Rate-limiting)**
+
 
 
 
