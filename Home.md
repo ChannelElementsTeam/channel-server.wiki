@@ -24,37 +24,43 @@ The core concept is a "channel".  This is a way for two or more people (or other
 
 The messages are exchanged using secure websockets.  The messages are encoded in a way that ensures that ChannelElements can be used for almost any form of digital communication.  We've considered clock synchronization, delivery sequencing, reliable transport, etc.   And we've kept it simple.  It's all based on common internet standards:  HTTPS, REST, websockets, and JSON.
 
-## Specifications 
+## Details 
 
 **[Architecture](./Architecture)**: the big picture of how it fits together
 
-**[Creating a new channel](./Creating-a-new-channel)**:  how to create a new channel
+### REST Services
 
-**[Channel Messages](./Channel-Messages)**:  the lowest level:  what a message looks like on a channel
+**[Getting a service provider](./Finding-a-server)**
 
-**[Channel Control Messages](./Control-Channel-Messages)**:  the control messages between a client and a server
+**[Registering](./Registration)**
 
-**[Channel Sockets](./Channel-Sockets)**:  how these sockets get created and connected
+**[Creating a new channel](./Creating-a-new-channel)**
 
-**[Joining a channel](./Joining-a-channel)**: the control messages exchanged over the socket to join a channel
+**[Fetching information about a channel](./Fetching-Information-on-a-channel)**
 
-**[Leaving a channel](./Leaving-a-channel)**: the control messages exchanged to leave a channel (permanently or temporarily)
+**[Fetching a list of channels](./Fetching-a-list-of-channels)**
 
-**[Using Channel History](./Channel-History)**:  how to catch up with channel content that happened before you joined
+**[Sharing a channel](./Sharing-a-channel)**
 
-**[Fetching information on a channel](./Fetching-Information-on-a-channel)**: information about a channel before connecting to it
+**[Using a share code](./Using-a-share-code)**
 
-**[Fetching a list of channels](./Fetching-a-list-of-channels)**: fetch recent channels from a provider that you've been active on
+### Channel Sockets
 
-**[Using a share code](./Using-a-share-code)**: what to do with a share code someone gives you
+**[Channel Sockets](./Channel-Sockets)**
 
-**[Sharing a channel](./Sharing-a-channel)**:  how to share a channel so that someone else can join
+**[Channel Messages](./Channel-Messages)**
 
-**[Registration](./Registration)**:  how a client gets started with a new service provider
+**[Channel Control Messages](./Control-Channel-Messages)**
 
-**[Finding-a-server](./Finding-a-server)**: how to find information about a server before registering
+### In-Band Channel Management 
 
-**[Notification messages](./Control-Message-Notifications)**:  notification control messages sent by the server to clients
+**[Joining a channel](./Joining-a-channel)**
+
+**[Leaving a channel](./Leaving-a-channel)**
+
+**[Using channel history](./Channel-History)**
+
+**[Notifications](./Control-Message-Notifications)**
 
 
 
