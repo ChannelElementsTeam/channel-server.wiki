@@ -16,6 +16,6 @@ Therefore in these cases, the server will send a **rate-limit** notification con
 
 The **channelId** indicates the channel that is being affected by the rate limit.  The client can assume that one or more of the messages carried on this channel have been dropped or are at risk of being dropped.
 
-The **options** provide information about why the rate limiting is occurring.  This may include one or more of the options agreed to in the [create-channel reply](./Creating-a-channel).
+The **options** provide information about why the rate limiting is occurring.  This may include one or more of the options agreed to in the [create-channel reply](./Creating-a-new-channel).
 
 Note that this notification will not be sent for every message being dropped.  It is an indication of a condition, and the server may send it periodically while that condition persists.
