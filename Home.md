@@ -44,6 +44,8 @@ The messages are exchanged using secure websockets.  The messages are encoded in
 
 **[Using a share code](./Using-a-share-code)**
 
+**[Accepting an invitation](./Accept-an-invitation)**
+
 **[Deleting a channel](./Deleting-a-channel)**
 
 ### Channel Sockets
