@@ -10,7 +10,7 @@ Let's start from a new ChannelElements client that has no prior association to a
 
 1. [finds a server](./Finding-a-server) using a service provider domain name provided by the user,
 1. [registers](./Registration) with that provider (although this may not require any user involvement), 
-2. [requests a new channel](./Creating-a-new-channel), 
+2. [creates a new channel](./Creating-a-new-channel), 
 3. [opens a socket](./Channel-Sockets) to the assigned transport switch, 
 4. [joins the new channel](./Joining-a-channel) by sending a **join** control message over the socket, 
 5. when requested by the user, [fetches a sharing code](./Sharing-a-channel), and 
@@ -20,7 +20,7 @@ One of these people with the share code gives it to their client which:
 
 1. [fetches information about the share code]() using the share code as a URL,
 2. [registers](./Registration) if the user hasn't previously registered with this service provider,
-3. [fetches channel information]() and the channel that is being shared,
+3. [accepts the invitation](./Accept-an-invitation) to become a member,
 4. [opens a socket]() to the transport switch handling this channel,
 5. [joins the channel]() by sending a **join** control message over the socket,
 6. [uses the join-reply]() to know what other participants are active on the channel, and
