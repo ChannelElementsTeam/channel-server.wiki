@@ -1,4 +1,4 @@
-Suppose someone sends you a ChannelElements share code, inviting you to join a channel.  What do you do with it?
+Suppose someone [sends you a ChannelElements share code](./Sharing-a-channel), inviting you to join a channel.  What do you do with it?
 
 The first thing you need is a ChannelElements client.  If we are successful you may have many to choose from.  Some might be web applications that you reach in your browser.  Others may be native apps on your laptop or phone.  In any case, each client will have a place where you can enter the share code you have received.  Here's what happens when you enter that share code.  
 
