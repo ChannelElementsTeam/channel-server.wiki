@@ -2,10 +2,11 @@ A ChannelElements message is a binary-encoded message sent over a [websocket](./
 
 Every message on these sockets has the same structure:
 
+    Header:        2 bytes:  Fixed header (supporting protocol mismatch detection and eventual versioning):  always 0xCE01
     Timestamp:     6 bytes:  milliseconds since Jan. 1, 1970 UTC, big-endian encoded
     Channel:       4 bytes:  identifies the channel, or zero for control messages
     Sender:        4 bytes:  identifies the channel participant, or zero for control messages
-    Behavior:       1 byte:  describes specific behaviors for handling this message
+    Behavior:      1 byte:   describes specific behaviors for handling this message
     Reserved:     17 bytes:  reserved - all zeros
     Payload:      variable:  remainder of message is binary payload whose structure is determined by the channel description
 
