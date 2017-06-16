@@ -13,7 +13,7 @@ Your client will ask the appropriate server for a share code using the sharingUr
 
     200 OK
     {
-      "shareCode": "https://example.org/d/invitation/3YfUU2f" 
+      "shareCode": "https://example.org/i/3YfUU2f" 
     }
 
 The POST body is JSON-encoded, identifies the **channelId** of the channel to be shared, and contains optional **details** that will be made available to the sharing recipient when they use the share code.
