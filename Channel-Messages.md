@@ -7,7 +7,7 @@ Every message on these sockets has the same structure:
     Channel:       4 bytes:  identifies the channel, or zero for control messages
     Sender:        4 bytes:  identifies the channel participant, or zero for control messages
     Behavior:      1 byte:   describes specific behaviors for handling this message
-    Reserved:     17 bytes:  reserved - all zeros
+    Reserved:     15 bytes:  reserved - all zeros
     Payload:      variable:  remainder of message is binary payload whose structure is determined by the channel description
 
 The **header** is a quick way to make sure that the message on the socket is using this ChannelElements protocol specification.  It may also be used in future to support versioning to support co-existing variants of this structure.
