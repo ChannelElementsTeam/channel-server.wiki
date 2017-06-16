@@ -2,7 +2,7 @@ A ChannelElements message is a binary-encoded message sent over a [websocket](./
 
 Every message on these sockets has the same structure:
 
-    Version:       2 bytes:  0xCE31 (big-endian)
+    Version:       2 bytes:  0xCEB1 (big-endian)
     Timestamp:     6 bytes:  milliseconds since Jan. 1, 1970 UTC, big-endian encoded
     Channel:       4 bytes:  identifies the channel, or zero for control messages
     Sender:        4 bytes:  identifies the channel participant, or zero for control messages
