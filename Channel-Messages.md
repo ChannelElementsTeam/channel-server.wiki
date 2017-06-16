@@ -10,7 +10,7 @@ Every message on these sockets has the same structure:
     Reserved:     15 bytes:  reserved - all zeros
     Payload:      variable:  remainder of message is binary payload whose structure is determined by the channel description
 
-The **version** is a quick way to make sure that the message on the socket is using this ChannelElements protocol specification.  It may also be used in future to support versioning to support co-existing variants of this structure.
+The **version** is a quick way to make sure that the message on the socket is using this ChannelElements protocol specification.  It may be extended in future to allow different message structures to co-exist on the same socket.
 
 The **timestamp** field contains the sender's clock at the time when the message was sent.  This may be valuable for some real-time (media) protocols.  But it is also important to allow clients in a conversation to all process messages in the same sequence.  The server does not guarantee that messages will be delivered in the same order to all participants.  So, when appropriate, clients should process messages in order based on the first 14 bytes of the message, regardless of the order in which the messages were received.
 
