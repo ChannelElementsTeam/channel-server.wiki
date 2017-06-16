@@ -1,10 +1,15 @@
 Suppose someone [sends you a ChannelElements share code](./Sharing-a-channel), inviting you to join a channel.  What do you do with it?
 
-The first thing you need is a ChannelElements client.  If we are successful you may have many to choose from.  Some might be web applications that you reach in your browser.  Others may be native apps on your laptop or phone.  In any case, each client will have a place where you can enter the share code you have received.  Here's what happens when you enter that share code.  
+You use any ChannelElements-compatible client to use this share code.  Once you have it, you can paste it into your client where it gives you the ability to use a share code.
 
-A ChannelElements share code is a URL.  Your client will fetch the information at that URL.  For example:
+The share code itself is a URL with the https scheme.  If that URL is pasted into a browser address bar, what will happen?  That answer is that the service provider will respond with a webpage telling the user what this is, and what they need to do next.  They can recommend a specific ChannelElements client, but should make sure that users know that they are free to use any client they want.  And the share code should be repeated on this page in a way that makes it as easy as possible for a user to copy the share code onto their clipboard so that they can then paste it into their client.  
+
+When you paste the share code into your client, here is what will happen:
+
+Your client will fetch the information at that URL, except that it will include an HTTP header to tell the server that it wants JSON-encoding of the response.  For example:
 
     GET https://example.org/d/invitation/3YfUU2f
+    Accept: application/json
 
     202 OK
     {
