@@ -8,7 +8,7 @@ When you paste the share code into your client, here is what will happen:
 
 Your client will fetch the information at that URL, except that it will include an HTTP header to tell the server that it wants JSON-encoding of the response.  For example:
 
-    GET https://example.org/d/invitation/3YfUU2f
+    GET https://example.org/i/3YfUU2f
     Accept: application/json
 
     202 OK
