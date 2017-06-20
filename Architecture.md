@@ -8,7 +8,7 @@ Channels are multiplexed together on a "channel socket" between a client and the
 
 Let's start from a new ChannelElements client that has no prior association to any specific service provider, and see what it takes to get a channel up and running.  The client proceeds as follows, using input from the user when necessary:
 
-1. [select a channel contract](./Choosing-a-channel-contract) and configure it
+1. [select a channel contract](./Channel-Contracts) and configure it
 2. [select a service provider](./Finding-a-server)
 3. [create a channel](./Creating-a-new-channel)
 4. [open a socket](./Channel-Sockets)
