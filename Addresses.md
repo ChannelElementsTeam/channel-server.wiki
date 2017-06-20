@@ -1,6 +1,6 @@
 Many of the entities in a ChannelElements network have identifiers:  channels, participants, etc.
 
-These are each identified using a 160-bit [Ethereum](./https://www.ethereum.org/) address.  There are several libraries to create such addresses, but they are essentially random numbers with cryptographically strong randomness and enough bits to make a collision (two addresses being the same) vanishingly small.
+These are each identified using a 160-bit [Ethereum](https://www.ethereum.org/) address.  There are several libraries to create such addresses, but they are essentially random numbers with cryptographically strong randomness and enough bits to make a collision (two addresses being the same) vanishingly small.
 
 When carried in a binary format (such as in the header of a [Channel Message](./Channel-Messages) to identify a channel or sender), an address is encoded as 20 bytes in big-endian order.
 
