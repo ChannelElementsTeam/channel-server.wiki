@@ -1,0 +1,5 @@
+When creating a channel, the user will decide on a contract and then ask one or more service providers to price the contract (if they will accept it at all) and will then decide which, if any, will be used to provide switching services for the channel.
+
+Some client implementations may have a predefined service provider or a predefined list of them.  It is recommended, however, that all clients allow the user to enter a domain (or full URL) to a service provider, so that they can choose among any available provider.  If, for example, they enter "example.org", the client will attempt to price the contract with that provider.  
+
+Some clients may choose to have a set of service providers configured by the user, and have the client ask all in parallel to price the proposed contract.  Afterward, a decision in made and the contract is finalized.
