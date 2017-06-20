@@ -16,7 +16,7 @@ Control messages are those whose channel and sender codes are both zero.  All co
       details: any; // dependent on type of message
     }
 
-The **requestId** is optional and is used for control messages that are requests for which a response is expected.  The responder will echo this same requestId in the corresponding response, allowing the requester to associate a response to the original request.
+The **requestId** is optional and is used for control messages that are requests for which a response is expected.  The responder will echo this same requestId in the corresponding response, allowing the requester to associate a response to the original request.  The format of the requestId is up to the original requester.  If responding to the request, this same string is returned.
 
 The **type** field is mandatory for all messages and tells the recipient the purpose of the message.  The supported types are as follows.  Tap on a message type to see additional details.
 * [**join** and **join-reply**](./Joining-a-channel):  Client's request to join a channel, and server's reply
