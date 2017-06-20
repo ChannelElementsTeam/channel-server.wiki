@@ -8,23 +8,22 @@ Channels are multiplexed together on a "channel socket" between a client and the
 
 Let's start from a new ChannelElements client that has no prior association to any specific service provider, and see what it takes to get a channel up and running.  The client proceeds as follows, using input from the user when necessary:
 
-1. [select a channel contract](./Choosing-a-channel-contract)
+1. [select a channel contract](./Choosing-a-channel-contract) and configure it
 2. [select a service provider](./Finding-a-server)
-2. [create a channel](./Creating-a-new-channel)
-3. [open a socket](./Channel-Sockets)
-4. [join the channel](./Joining-a-channel)
-5. [get a sharing code](./Sharing-a-channel), and 
-6. make that share code available to one or more other people (through any means of communicating a URL, including a different channel).  
+3. [create a channel](./Creating-a-new-channel)
+4. [open a socket](./Channel-Sockets)
+5. [join the channel](./Joining-a-channel)
+6. [get a sharing code](./Sharing-a-channel)
+7. make that share code available to one or more other people (through any means of communicating a URL, including a different channel).  
 
 One of these people with the share code gives it to their client which will:
 
-1. [fetch information about the share code]() using the share code as a URL,
-2. [registers](./Registration) if the user hasn't previously registered with this service provider,
-3. [accepts the invitation](./Accept-an-invitation) to become a member,
-4. [opens a socket]() to the transport switch handling this channel,
-5. [joins the channel]() by sending a **join** control message over the socket,
-6. [uses the join-reply]() to know what other participants are active on the channel, and
-7. sends messages using the channel and participant codes provided in the **join-reply**.
+1. [fetch information about the share code](./Using-a-share-code)
+2. [accept the invitation](./Accept-an-invitation)
+3. [open a socket](./Channel-Sockets)
+4. [join the channel](./Joining-a-channel)
+5. [fetch history](./Channel-History)
+5. send and receive messages
 
 When anyone joins or leaves a channel, the channel server will deliver in-band control notifications telling other active participants about that change.  In this way, each client can keep track of presence of members in each channel.
 
