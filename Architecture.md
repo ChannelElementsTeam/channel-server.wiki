@@ -8,18 +8,17 @@ Channels are multiplexed together on a "channel socket" between a client and the
 
 Let's start from a new ChannelElements client that has no prior association to any specific service provider, and see what it takes to get a channel up and running.  The client proceeds as follows, using input from the user when necessary:
 
-1. [selects a channel contract](./Choosing-a-channel-contract) based on selection or input from the user,
-2. [selects a service provider](./Finding-a-server) using a domain name provided by the user,
-1. [registers](./Registration) with that provider (although this may not require any user involvement), 
-2. [creates a new channel](./Creating-a-new-channel), 
-3. [opens a socket](./Channel-Sockets) to the assigned transport switch, 
-4. [joins the new channel](./Joining-a-channel) by sending a **join** control message over the socket, 
-5. when requested by the user, [fetches a sharing code](./Sharing-a-channel), and 
-6. makes that share code available to one or more other people (through any means of communicating a URL, including a different channel).  
+1. [select a channel contract](./Choosing-a-channel-contract)
+2. [select a service provider](./Finding-a-server)
+2. [create a channel](./Creating-a-new-channel)
+3. [open a socket](./Channel-Sockets)
+4. [join the channel](./Joining-a-channel)
+5. [get a sharing code](./Sharing-a-channel), and 
+6. make that share code available to one or more other people (through any means of communicating a URL, including a different channel).  
 
-One of these people with the share code gives it to their client which:
+One of these people with the share code gives it to their client which will:
 
-1. [fetches information about the share code]() using the share code as a URL,
+1. [fetch information about the share code]() using the share code as a URL,
 2. [registers](./Registration) if the user hasn't previously registered with this service provider,
 3. [accepts the invitation](./Accept-an-invitation) to become a member,
 4. [opens a socket]() to the transport switch handling this channel,
