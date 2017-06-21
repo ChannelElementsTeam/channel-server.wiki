@@ -1,6 +1,6 @@
 # Welcome to Channel Elements Server!
 
-Think about Channel Elements as a successor to email and chat.  It's a new internet protocol supporting a wide variety of modes of communication from occasional offline markup messages like email to chat-style group conversations to real-time media and gaming.  Like email, the protocol is open, and this project includes a full reference implementation of a server for that protocol.
+Think about Channel Elements as a successor to email and chat.  It's a new internet protocol supporting a wide variety of modes of communication from occasional offline markup messages like email to chat-style group conversations to real-time media and gaming.  Like email, the protocol is open, and this project includes a full reference implementation of a server for that protocol.  Unlike older communication technologies, Channel Elements is deeply integrated with a new crypto-currency called ChannelCoin.  This enables a whole range of new possibilities for how this network works -- providing end-users, advertisers, and others much more power over how communications work.
 
 ## Why Channel Elements?
 
@@ -12,7 +12,7 @@ On this GitHub project you'll find specifications for this new protocol.  And yo
 
 ## What is Channel Elements?
 
-There are three pieces in the system:  servers, clients, and components.  There can be many server implementations that co-exist.  There can be many client implementations that interoperate.  And there can be others that don't interoperate but use the same servers concurrently.  A single client can work with multiple servers at the same time, so that clients are not divided up into islands.  
+There are four parts to the system:  servers, clients, contracts, and components.  There can be many server implementations that co-exist.  There can be many client implementations that interoperate.  And there can be others that don't interoperate but use the same servers concurrently.  A single client can work with multiple servers at the same time, so that clients are not divided up into islands.  Contracts define how communications will work between people and other entities.  And components allow for almost unlimited flexibility in how to communicate.
 
 This project covers just the server (or "service provider") portion of Channel Elements.  There is lots of interesting innovation and open protocols on the client side as well in sister projects in ChannelElementsTeam.
 
